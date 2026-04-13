@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammed Darboe — Founder & Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Epilogue:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- CURSOR -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">MD<span class="dot">.</span></a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-noise"></div>
+      <div class="hero-lines"></div>
+
+      <div class="hero-left">
+        <div class="hero-eyebrow reveal">
+          <span class="eyebrow-dot"></span>
+          Banjul, The Gambia 🇬🇲
+        </div>
+
+        <h1 class="hero-name reveal">
+          <span class="name-line">Muhammed</span>
+          <span class="name-line italic-stroke">Darboe</span>
+        </h1>
+
+        <p class="hero-role reveal">
+          <span id="typed-text"></span><span class="cursor">_</span>
+        </p>
+
+        <p class="hero-desc reveal">
+          I build scalable digital products — from mobile apps to platforms —
+          that solve real problems across West Africa. Co-founding
+          <em>TeranGO</em>, a full-ecosystem e-commerce & delivery platform.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="hero-stat">
+            <span class="hero-stat-num">3+</span>
+            <span class="hero-stat-label">Years Building</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">15+</span>
+            <span class="hero-stat-label">Major Products</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">2+</span>
+            <span class="hero-stat-label">Startup Founded</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="hero-photo-frame">
+          <div class="photo-bg-shape"></div>
+          <div class="hero-photo-wrap">
+            <!-- Replace src with your actual photo path -->
+            <img
+              src="images/photo.png"
+              alt="Muhammed Darboe"
+              class="hero-photo"
+              id="heroPhoto"
+            />
+            <div class="photo-fallback" id="photoFallback">MD</div>
+          </div>
+          <div class="photo-tag photo-tag-1">
+            <span class="tag-dot"></span> Open to Collabs
+          </div>
+          <div class="photo-tag photo-tag-2">
+            <span class="tag-icon">⚡</span> CTO @ TeranGO
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <div class="scroll-track">
+          <div class="scroll-thumb"></div>
+        </div>
+        <span>scroll</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-tag reveal">01 — About</div>
+        <div class="about-grid">
+          <div class="about-left reveal">
+            <h2 class="section-title">
+              Not just a<br /><em>developer.</em><br />A builder.
+            </h2>
+          </div>
+          <div class="about-right">
+            <p class="reveal">
+              I'm a Full-Stack Software Engineer and entrepreneur with 3+ years
+              of experience crafting modern mobile and web applications. My work
+              sits at the intersection of engineering precision and product
+              thinking.
+            </p>
+            <p class="reveal">
+              Where most developers write code, I architect ecosystems. I've led
+              teams, mentored developers, co-founded a startup, and spoken at
+              tech events — all while shipping real products used by real
+              people.
+            </p>
+            <p class="reveal">
+              My mission: accelerate digital transformation across The Gambia
+              and West Africa through technology that's beautiful, fast, and
+              impactful.
+            </p>
+            <div class="about-pills reveal">
+              <span>🚀 Founder</span> <span>💰 Entrepeneur</span
+              ><span>⚙️ Engineer</span><span>🎨 UI/UX</span>
+              <span>📱 Mobile Dev</span><span>👥 Community Builder</span
+              ><span>🔎 Science Enthusiast</span><span>🌍 West Africa</span
+              ><span>🎤 Speaker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-tag reveal">02 — Skills</div>
+        <h2 class="section-title reveal">
+          The Stack<br /><em>I Build With</em>
+        </h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-num">01</div>
+            <h3>Frontend</h3>
+            <div class="skill-list">
+              <span>React</span><span>Next.js</span><span>TypeScript</span>
+              <span>JavaScript</span><span>Flutter</span
+              ><span>React Native</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-num">02</div>
+            <h3>Backend</h3>
+            <div class="skill-list">
+              <span>Node.js</span><span>Express</span><span>Python</span>
+              <span>REST APIs</span><span>Frappe</span><span>Auth Systems</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-num">03</div>
+            <h3>Databases</h3>
+            <div class="skill-list">
+              <span>Supabase</span><span>PostgreSQL</span><span>Firebase</span>
+              <span>MongoDB</span><span>MySQL</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-num">04</div>
+            <h3>Tools & Platforms</h3>
+            <div class="skill-list">
+              <span>Git</span><span>Docker</span><span>Railway</span>
+              <span>Cloudinary</span><span>Render</span><span>Twilio</span
+              ><span>WordPress</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-tag reveal">03 — Projects</div>
+        <h2 class="section-title reveal">Things I've<br /><em>Shipped</em></h2>
+
+        <!-- TeranGO — FEATURED -->
+        <div class="terango-feature reveal">
+          <div class="terango-header">
+            <div class="terango-badge">⭐ Co-Founded & Architected</div>
+            <h3 class="terango-title">TeranGO</h3>
+            <p class="terango-tagline">
+              A full-ecosystem e-commerce & delivery platform built for The
+              Gambia. Food, groceries, pharmacy, and logistics — all in one
+              seamless experience.
+            </p>
+          </div>
+
+          <div class="terango-body">
+            <div class="terango-left">
+              <p class="terango-desc">
+                From scratch to production — I designed and built every layer of
+                this platform. Real-time order tracking, multi-vendor systems,
+                local payment integration, and four interconnected apps that
+                work as one seamless ecosystem.
+              </p>
+
+              <div class="terango-tech-row">
+                <span>React Native</span><span>Next.js</span
+                ><span>Supabase</span> <span>Node.js</span
+                ><span>Cloudinary</span><span>Wave Pay</span>
+              </div>
+
+              <div class="terango-apps">
+                <div class="terango-app-card">
+                  <div class="tac-icon-wrap">
+                    <span class="tac-icon">📱</span>
+                  </div>
+                  <div class="tac-info">
+                    <strong>User App</strong>
+                    <p>
+                      Shop food, groceries, pharmacy & book deliveries.
+                      Real-time tracking included.
+                    </p>
+                  </div>
+                  <div class="tac-arrow">→</div>
+                </div>
+                <div class="terango-app-card">
+                  <div class="tac-icon-wrap">
+                    <span class="tac-icon">🚗</span>
+                  </div>
+                  <div class="tac-info">
+                    <strong>Driver App</strong>
+                    <p>
+                      Ride booking, delivery management & live location
+                      features.
+                    </p>
+                  </div>
+                  <div class="tac-arrow">→</div>
+                </div>
+                <div class="terango-app-card">
+                  <div class="tac-icon-wrap">
+                    <span class="tac-icon">🖥️</span>
+                  </div>
+                  <div class="tac-info">
+                    <strong>Admin Dashboard</strong>
+                    <p>
+                      Full analytics, order management, vendor control & user
+                      insights.
+                    </p>
+                  </div>
+                  <div class="tac-arrow">→</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="terango-right">
+              <img
+                src="images/app-mockup.jpeg"
+                alt="TeranGO app mockup"
+                class="terango-mockup-image"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Projects -->
+        <div class="projects-grid" id="projectsGrid"></div>
+
+        <!-- FREELANCE WORK -->
+        <div class="freelance-section reveal">
+          <div class="freelance-header">
+            <div class="freelance-badge">💼 Freelance</div>
+            <h3 class="freelance-title">
+              Websites for Institutions &amp; Organizations
+            </h3>
+            <p class="freelance-sub">
+              Beyond product work, I build bespoke websites for NGOs,
+              foundations, government bodies, and community organizations —
+              helping them establish a strong digital presence.
+            </p>
+          </div>
+
+          <div class="freelance-grid">
+            <div class="fl-card">
+              <div class="fl-card-image-wrap">
+                <img
+                  src="images/ddyf.jpeg"
+                  alt="DDYF Website"
+                  class="fl-card-image"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
+                <div
+                  class="fl-card-placeholder"
+                  style="background: linear-gradient(135deg, #0a1a0a, #0f2a12)"
+                >
+                  <span>🌍</span><span>DDYF Website</span>
+                </div>
+                <div class="fl-card-overlay">
+                  <span class="fl-cat">Child Fund</span>
+                </div>
+              </div>
+              <div class="fl-card-body">
+                <h4>Ding Ding Yiriwara Foundation</h4>
+                <p>
+                  Official website for a Gambian child fund organization
+                  supporting youth welfare, education, and community
+                  development. Built to amplify their mission and reach donors
+                  worldwide.
+                </p>
+                <div class="fl-tech">
+                  <span>Next.js</span><span>WordPress</span
+                  ><span>Responsive</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="fl-cta-card">
+              <div class="fl-cta-icon">🤝</div>
+              <h4>Need a website for your institution?</h4>
+              <p>
+                I work with NGOs, foundations, schools, government agencies, and
+                community organizations to build professional, high-quality
+                websites that make an impact.
+              </p>
+              <ul class="fl-services">
+                <li>Non-profits &amp; NGOs</li>
+                <li>Government Institutions</li>
+                <li>Schools &amp; Universities</li>
+                <li>Community Organizations</li>
+                <li>Child &amp; Youth Foundations</li>
+                <li>Corporate Websites</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn btn-primary"
+                style="margin-top: 1.5rem; display: inline-flex"
+                >Get in Touch →</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-tag reveal">04 — Experience</div>
+        <h2 class="section-title reveal">Where I've<br /><em>Worked</em></h2>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="tl-year">2023<br />Present</div>
+            <div class="tl-line">
+              <div class="tl-dot"></div>
+              <div class="tl-track"></div>
+            </div>
+            <div class="tl-card">
+              <div class="tl-meta">
+                <span class="tl-company">InSIST Global</span>
+                <span class="tl-period">Oct 2023 – Present</span>
+              </div>
+              <h3>Software Engineer</h3>
+              <ul>
+                <li>
+                  Collaborated on full-scale insurance management system using
+                  Frappe
+                </li>
+                <li>
+                  Built modern web apps with React/Next.js — recognised for
+                  exceptional UI detail
+                </li>
+                <li>
+                  Led intern developers in building websites and applications
+                </li>
+                <li>
+                  Developed full-stack Task Management system (MERN stack)
+                </li>
+                <li>Enhanced a large-scale mobile eCommerce application</li>
+              </ul>
+              <div class="tl-tech">
+                <span>React</span><span>Next.js</span><span>Node.js</span
+                ><span>Frappe</span><span>MERN</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="tl-year">2025<br />Present</div>
+            <div class="tl-line">
+              <div class="tl-dot tl-dot-accent"></div>
+              <div class="tl-track"></div>
+            </div>
+            <div class="tl-card tl-card-featured">
+              <div class="tl-featured-badge">⭐ Founder</div>
+              <div class="tl-meta">
+                <span class="tl-company">TeranGO</span>
+                <span class="tl-period">Jan 2025 – Present</span>
+              </div>
+              <h3>Co-Founder & CTO</h3>
+              <ul>
+                <li>
+                  Architected full ecosystem: mobile apps, admin dashboard,
+                  backend systems
+                </li>
+                <li>
+                  Built real-time location tracking, ride booking, and delivery
+                  features
+                </li>
+                <li>
+                  Designed multi-service platform (food, grocery, pharmacy,
+                  logistics)
+                </li>
+                <li>Integrated local payment solutions including Wave</li>
+                <li>Focused heavily on UI/UX quality across all platforms</li>
+              </ul>
+              <div class="tl-tech">
+                <span>React Native</span><span>Next.js</span
+                ><span>Supabase</span><span>Node.js</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="tl-year">2020<br />2022</div>
+            <div class="tl-line">
+              <div class="tl-dot"></div>
+            </div>
+            <div class="tl-card">
+              <div class="tl-meta">
+                <span class="tl-company">The Unspoken Media</span>
+                <span class="tl-period">Jul 2020 – 2022</span>
+              </div>
+              <h3>Talk Show Host / Co-founder</h3>
+              <ul>
+                <li>
+                  Co-hosted and produced engaging talk shows for QTv and YouTube
+                </li>
+                <li>
+                  Led pre-production: guest booking, research, script
+                  development
+                </li>
+                <li>
+                  Represented the brand in radio interviews on youth development
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-tag reveal">05 — Leadership</div>
+        <h2 class="section-title reveal">Beyond the<br /><em>Code</em></h2>
+        <div class="achievements-grid">
+          <div class="ach-card reveal">
+            <span class="ach-num">01</span>
+            <span class="ach-icon">🎓</span>
+            <h3>BSc Biology + CS</h3>
+            <p>
+              University of The Gambia — combining scientific thinking with
+              software engineering.
+            </p>
+          </div>
+          <div class="ach-card reveal">
+            <span class="ach-num">02</span>
+            <span class="ach-icon">🧑‍🏫</span>
+            <h3>Mentor — STEM Africa</h3>
+            <p>
+              Mentored young Gambians at STEM Africa Gambia Fest 2024, inspiring
+              the next generation.
+            </p>
+          </div>
+          <div class="ach-card reveal">
+            <span class="ach-num">03</span>
+            <span class="ach-icon">🎤</span>
+            <h3>Tech Speaker</h3>
+            <p>
+              Speaker at tech and stakeholder events. Strong advocate for
+              digital transformation in The Gambia.
+            </p>
+          </div>
+          <div class="ach-card reveal">
+            <span class="ach-num">04</span>
+            <span class="ach-icon">🏆</span>
+            <h3>TAFLA Leadership Academy</h3>
+            <p>
+              Graduate of TAFLA Leadership Academy (2023) — trained in
+              leadership, strategy, and impact.
+            </p>
+          </div>
+          <div class="ach-card reveal">
+            <span class="ach-num">05</span>
+            <span class="ach-icon">❤️</span>
+            <h3>Event Coordinator — LAMFAM</h3>
+            <p>
+              Coordinating charity events with LAMFAM since 2022, giving back to
+              the community.
+            </p>
+          </div>
+          <div class="ach-card reveal">
+            <span class="ach-num">06</span>
+            <span class="ach-icon">🌍</span>
+            <h3>Digital Transformation</h3>
+            <p>
+              Aligning business needs with technical solutions to accelerate
+              West Africa's digital economy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-tag reveal">06 — Contact</div>
+        <div class="contact-layout">
+          <div class="contact-left reveal">
+            <h2 class="section-title">
+              Let's build<br /><em>something</em><br />great.
+            </h2>
+            <p>
+              Whether you're looking to collaborate, hire an engineer, or just
+              want to connect — I'd love to hear from you.
+            </p>
+            <div class="contact-links">
+              <a
+                href="https://wa.me/2207595999?text=Hi%20Muhammed%2C%20I%20would%20like%20to%20connect."
+                class="contact-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="cl-icon">💬</span>
+                <div>
+                  <span class="cl-label">WhatsApp</span>
+                  <span class="cl-val">Contact on WhatsApp</span>
+                </div>
+              </a>
+              <a href="mailto:darboedev@gmail.com" class="contact-link">
+                <span class="cl-icon">✉</span>
+                <div>
+                  <span class="cl-label">Email</span>
+                  <span class="cl-val">darboedev@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+2207595999" class="contact-link">
+                <span class="cl-icon">📞</span>
+                <div>
+                  <span class="cl-label">Phone</span>
+                  <span class="cl-val">+220 7595999</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span class="footer-logo">MD<span class="dot">.</span></span>
+          <p>Building the digital future of West Africa.</p>
+        </div>
+        <div class="footer-right">
+          <div class="footer-socials">
+            <a href="https://github.com" target="_blank" title="GitHub">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"
+                />
+              </svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+            </a>
+            <a href="mailto:darboedev@gmail.com" title="Email">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.907 1.528-1.148C21.69 2.28 24 3.434 24 5.457z"
+                />
+              </svg>
+            </a>
+          </div>
+          <p class="footer-copy">
+            © 2025 Muhammed Darboe. Designed & built with ❤️ in The Gambia 🇬🇲
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
